@@ -1,0 +1,24 @@
+# Memorias de Achiotes
+
+Sitio web educativo de una sola página, desarrollado con HTML, CSS y JavaScript.
+
+## Cómo editar
+1. Abre la carpeta `sitio_intercultural` en Visual Studio Code.
+2. Abre `index.html`.
+3. Busca los textos que quieras cambiar y reemplázalos por tu información.
+4. Para cambiar colores, modifica las variables que aparecen al inicio de `<style>` (por ejemplo `--verde`, `--dorado`).
+5. Para colocar fotografías, reemplaza el bloque `photo-placeholder` por una etiqueta `<img src="imagenes/mi-foto.jpg" alt="Descripción">`.
+6. Para incorporar videos y libros, sustituye los enlaces de ejemplo de la sección `#recursos` por los enlaces públicos de tus recursos.
+
+## Cómo visualizar
+Abre `index.html` en tu navegador. También puedes instalar la extensión Live Server en Visual Studio Code y seleccionar “Open with Live Server”.
+
+## Cómo publicar con GitHub Pages
+1. Crea un repositorio público en GitHub.
+2. Sube `index.html` (y las carpetas de imágenes o recursos que agregues).
+3. En el repositorio, entra a Settings > Pages.
+4. En “Build and deployment”, selecciona “Deploy from a branch”.
+5. Elige la rama `main` y la carpeta `/root`, guarda y espera a que GitHub Pages publique el sitio.
+
+## Importante
+Los relatos, testimonios, fotografías, audios y videos deben contar con autorización de sus autores o protagonistas. Revisa y completa los textos de ejemplo antes de presentar el sitio como producto final.
